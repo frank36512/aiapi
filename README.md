@@ -17,7 +17,7 @@
 
 ## 目录
 
-1. [国内综合全能中转站（31家）](#一国内综合全能中转站25家) - 中文客服+支付宝/微信+可开票，适配企业/个人
+1. [国内综合全能中转站（32家）](#一国内综合全能中转站25家) - 中文客服+支付宝/微信+可开票，适配企业/个人
 
 2. [国内开源模型专属中转站（19家）](#二国内开源模型专属中转站19家) - 专注Llama/Qwen/DeepSeek等开源模型
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 一、国内综合全能中转站（31家）
+## 一、国内综合全能中转站（32家）
 
 ✅ 核心特点：支持中文客服、支付宝/微信支付、可开具企业发票，兼容GPT-4、Claude、Gemini、国内大模型等全类型，稳定性适中，适配企业生产和个人开发。
 
@@ -102,6 +102,9 @@
 29. Redapi：https://redapi.vip 「注册送 $5 站内余额｜Anthropic + OpenAI 双协议｜GPT / Claude / Gemini / Grok / 国产模型」
 30. 万钥 Wanyra API：https://api.star1age.cn 「国内直连，OpenAI 兼容 /v1 接口」
 31. LinkAGI：https://api.linktoagi.com 「按量计费的第三方 API 中转站，主要用于接入 Codex」
+
+32. Lumda AI：https://www.lumdatech.com 「OpenAI + Anthropic 双协议，一套 Key 接 Claude/GPT/Gemini/DeepSeek/GLM，按量计费支持支付宝微信」
+
 
 ## 二、国内开源模型专属中转站（19家）
 
