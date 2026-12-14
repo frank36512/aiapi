@@ -18,7 +18,7 @@ Last Updated: November 4, 2026
 
 1. [Domestic Comprehensive Transfer Stations (25)](#1-domestic-comprehensive-transfer-stations-25) - Chinese customer service + Alipay/WeChat + invoicing, suitable for enterprises/individuals
 2. [Domestic Open Source Model Transfer Stations (19)](#2-domestic-open-source-model-transfer-stations-19) - Focus on Llama/Qwen/DeepSeek and other open source models
-3. [Claude Code/CodeX/Gemini CLI Transfer Stations (12)](#3-claude-codecodexgemini-cli-transfer-stations-12) - Only for IDE/CLI environment calls
+3. [Claude Code/CodeX/Gemini CLI Transfer Stations (14)](#3-claude-codecodexgemini-cli-transfer-stations-14) - Only for IDE/CLI environment calls
 4. [International AI API Transfer Stations (54)](#4-international-ai-api-transfer-stations-54) - Overseas official transfer, most complete models, stability priority
 5. [Lightweight Testing/Niche Transfer Stations (7)](#5-lightweight-testingniche-transfer-stations-7) - Free testing credits, small amounts available, suitable for short-term testing
 6. [Quick Selection Guide](#6-quick-selection-guide) - Quickly match the best platform by scenario
@@ -131,7 +131,7 @@ Last Updated: November 4, 2026
 
 ---
 
-## 3. Claude Code/CodeX/Gemini CLI Transfer Stations (12)
+## 3. Claude Code/CodeX/Gemini CLI Transfer Stations (14)
 
 ✅ **Core Features**: Only support calls in IDE (VS Code, PyCharm, etc.) and CLI environments, focused on code generation, debugging, and optimization, do not support general text/image APIs, suitable for developers.
 
@@ -160,6 +160,8 @@ Last Updated: November 4, 2026
 12. **CloseAI**: https://www.closeai-asia.com - "Claude Code/CodeX full support, enterprise-grade high availability, high concurrency"
 
 13. **Code By AI**: https://www.codebyai.net - "One key for Claude Code/Codex/Gemini CLI, pay per token with no subscription, cards/WeChat Pay/Alipay via Stripe, US$3 minimum top-up"
+
+14. **iAgent**: https://ai.iagent.dev/ - "Usage-based gateway with Codex and Claude Code setup guides for OpenAI Responses and Anthropic Messages"
 
 ---
 

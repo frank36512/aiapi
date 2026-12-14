@@ -21,7 +21,7 @@
 
 2. [国内开源模型专属中转站（19家）](#二国内开源模型专属中转站19家) - 专注Llama/Qwen/DeepSeek等开源模型
 
-3. [Claude Code/CodeX/Gemini CLI专用中转站（13家）](#三claude-codecodexgemini-cli专用中转站12家) - 仅适配IDE/CLI环境调用
+3. [Claude Code/CodeX/Gemini CLI专用中转站（16家）](#三claude-codecodexgemini-cli专用中转站16家) - 仅适配IDE/CLI环境调用
 
 4. [国际AI API中转站（57家）](#四国际ai-api中转站55家) - 海外官转、模型最全、稳定优先
 
@@ -147,7 +147,7 @@
 
 ---
 
-## 三、Claude Code/CodeX/Gemini CLI专用中转站（14家）
+## 三、Claude Code/CodeX/Gemini CLI专用中转站（16家）
 
 ✅ 核心特点：仅支持在IDE（VS Code、PyCharm等）、CLI环境调用，专注代码生成、调试、优化，不支持通用文本/图片API，适合开发者使用。
 
@@ -180,6 +180,8 @@
 14. QCode.cc：https://qcode.cc 「一个 Key 同时走 Anthropic 和 OpenAI 两种协议，适配 Claude Code / Codex CLI；Claude、GPT、GLM、Kimi、DeepSeek、Qwen；按官方价 ×1.0 计费」
 
 15. TokenMilo：https://www.tokenmilo.com/zh/ 「满血 Claude/GPT 共 21 个模型、一个 Key 兼容 OpenAI/Anthropic 协议、国内直连、Claude Code/Codex/Cursor 图文教程、微信/USDC 充值、首充 $20 及以上赠 $5」
+
+16. iAgent：https://ai.iagent.dev/ 「提供 Codex 与 Claude Code 配置指南，兼容 OpenAI Responses 和 Anthropic Messages，按用量计费」
 
 ---
 
