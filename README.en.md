@@ -16,7 +16,7 @@ Last Updated: November 4, 2026
 
 ## Table of Contents
 
-1. [Domestic Comprehensive Transfer Stations (25)](#1-domestic-comprehensive-transfer-stations-25) - Chinese customer service + Alipay/WeChat + invoicing, suitable for enterprises/individuals
+1. [Domestic Comprehensive Transfer Stations (26)](#1-domestic-comprehensive-transfer-stations-26) - Chinese customer service + Alipay/WeChat + invoicing, suitable for enterprises/individuals
 2. [Domestic Open Source Model Transfer Stations (19)](#2-domestic-open-source-model-transfer-stations-19) - Focus on Llama/Qwen/DeepSeek and other open source models
 3. [Claude Code/CodeX/Gemini CLI Transfer Stations (12)](#3-claude-codecodexgemini-cli-transfer-stations-12) - Only for IDE/CLI environment calls
 4. [International AI API Transfer Stations (54)](#4-international-ai-api-transfer-stations-54) - Overseas official transfer, most complete models, stability priority
@@ -29,7 +29,7 @@ Last Updated: November 4, 2026
 
 ---
 
-## 1. Domestic Comprehensive Transfer Stations (25)
+## 1. Domestic Comprehensive Transfer Stations (26)
 
 ✅ **Core Features**: Support Chinese customer service, Alipay/WeChat payment, enterprise invoicing, compatible with GPT-4, Claude, Gemini, domestic large models and other full types, moderate stability, suitable for enterprise production and personal development.
 
@@ -84,6 +84,8 @@ Last Updated: November 4, 2026
 24. **Yiye Zhiqiu API**: https://88996.cloud/ - "Lightweight, testing-friendly, no minimum spend" [Pending verification]
 
 25. **SulianAI**: https://sulianai.com - "Low latency, multi-line backup, general for individuals/enterprises" [Pending verification]
+
+26. **Vooqi API (伍六七API)**: https://vooqi.xyz - "OpenAI- and Anthropic-compatible endpoints with public Claude Code / Codex setup documentation"
 
 ---
 
