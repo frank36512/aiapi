@@ -303,7 +303,7 @@
 
 58. 盈算智服（Yingsuan AI）：https://yingsuan.top 「面向东南亚/南亚开发者、DeepSeek+Kimi K3+GLM+Qwen聚合」
 
-59. MartLLM：https://martllm.com 「美国公司、一个 Key 用 GPT/Claude/Gemini/DeepSeek/Qwen 等模型、OpenAI/Anthropic 双协议、按服务商实际成本扣费、预付 $5 起、银行卡/PayPal、无需 KYC」
+59. MartLLM：https://martllm.com 「美国公司、一个 Key 用 GPT/Claude/Gemini/DeepSeek/Qwen 等模型、OpenAI/Anthropic 双协议、按服务该请求的报价扣费、预付 $5 起、银行卡/PayPal、无需 KYC」
 ---
 
 ## 五、轻量测试/小众中转站（8家）
