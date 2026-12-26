@@ -302,6 +302,8 @@
 57. 夸父社API：https://kuafushe.cc 「New API 中转站，OpenAI/Anthropic 双协议，支持 Claude Code/Codex/Cursor」
 
 58. 盈算智服（Yingsuan AI）：https://yingsuan.top 「面向东南亚/南亚开发者、DeepSeek+Kimi K3+GLM+Qwen聚合」
+
+59. DropRouter：https://droprouter.com 「OpenAI / Anthropic 双协议，GPT / Claude / Gemini 等文本、图像、视频模型，公开实时价格，预付费按量计费，10美元起充」
 ---
 
 ## 五、轻量测试/小众中转站（8家）
