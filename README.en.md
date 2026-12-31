@@ -274,6 +274,7 @@ Last Updated: November 4, 2026
 53. **lanbuff.app**: https://lanbuff.app - "Claude Code / Codex dedicated groups, multi-model support, multiple payment methods, invoicing available, public endpoints available for probing"
 
 54. **Tokens Forge**: https://tokens-forge.com - "GPT / Claude / Gemini style models and routing models"
+55. **SuperToken**: https://supertoken.id - "Prepaid multi-model API for developers in Indonesia, OpenAI- and Anthropic-compatible, 20 models in the current catalog, QRIS payment"
 
 ---
 

@@ -302,6 +302,7 @@
 57. 夸父社API：https://kuafushe.cc 「New API 中转站，OpenAI/Anthropic 双协议，支持 Claude Code/Codex/Cursor」
 
 58. 盈算智服（Yingsuan AI）：https://yingsuan.top 「面向东南亚/南亚开发者、DeepSeek+Kimi K3+GLM+Qwen聚合」
+59. SuperToken：https://supertoken.id 「面向印尼开发者的预付费多模型 API，OpenAI/Anthropic 双协议，当前目录 20 个模型，支持 QRIS 付款」
 ---
 
 ## 五、轻量测试/小众中转站（8家）
